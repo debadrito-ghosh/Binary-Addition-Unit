@@ -22,7 +22,7 @@ The circuit performs binary addition of three input bits (A, B and Carry-in) and
 - Breadboard
 - Input switches
 - LEDs
-- Pull-down resistors
+- Pull-Up resistors
 - Current-limiting resistors
 - Connecting wires
 
