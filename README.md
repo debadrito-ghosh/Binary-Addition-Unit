@@ -1,4 +1,4 @@
-FPGA-Based Binary Addition Unit
+FPGA-Based Digital Binary Addition Unit
 
 Implementation of a 1-Bit Full Adder using Verilog HDL on Vicharak Shrike Lite
 
@@ -45,28 +45,13 @@ It generates two outputs:
 - Sum = A XOR B XOR Cin
 - Carry-out = (A AND B) OR (B AND Cin) OR (A AND Cin)
 
-6. Full Adder Truth Table
-
-The following truth table represents all possible combinations of the three input bits and their corresponding outputs.
-
-A     B     Cin     Sum     Carry-out
--------------------------------------
-0     0      0       0          0
-0     0      1       1          0
-0     1      0       1          0
-0     1      1       0          1
-1     0      0       1          0
-1     0      1       0          1
-1     1      0       0          1
-1     1      1       1          1
-
-7. Hardware Implementation and Verification
+6. Hardware Implementation and Verification
 
 The Full Adder logic was implemented on the FPGA board using physical switches as inputs and LEDs as outputs.
 
 Different combinations of the input switches were tested. The corresponding Sum and Carry outputs were observed and verified against the Full Adder truth table to confirm the correct functioning of the circuit.
 
-8. Repository Structure
+7. Repository Structure
 
 The repository contains the following project files:
 
@@ -76,9 +61,9 @@ The repository contains the following project files:
 - "CSE2596_Final_Project_Report_Group7(FINAL).pdf" – Complete project report containing implementation details and hardware photographs.
 - "README.md" – Project overview and documentation.
 
-9. Individual Team Contributions
+8. Individual Team Contributions
 
-9.1 Debadrito Ghosh
+8.1 Debadrito Ghosh
 
 Role: Digital Logic Design, FPGA Programming, Documentation and Team Coordination
 
@@ -93,7 +78,7 @@ Responsibilities:
 Deliverables:
 Verilog source code, FPGA bitstream, completed project report and coordinated project execution.
 
-9.2 Namrita Dash
+8.2 Namrita Dash
 
 Role: Technical Research, Assistance and Presentation
 
@@ -106,7 +91,7 @@ Responsibilities:
 Deliverables:
 Technical research findings, reference materials and project presentation.
 
-9.3 Aryan Agrawal
+8.3 Aryan Agrawal
 
 Role: Hardware Implementation and Bug Fixing
 
@@ -120,7 +105,7 @@ Responsibilities:
 Deliverables:
 Functional hardware circuit, connection photographs and corrected GPIO configuration.
 
-9.4 Bijayni Harichandan
+8.4 Bijayni Harichandan
 
 Role: Testing and Verification
 
@@ -133,16 +118,16 @@ Responsibilities:
 Deliverables:
 Simulation waveforms, test results and hardware verification records.
 
-10. Project Documentation
+9. Project Documentation
 
 The complete project report is available in this repository as a PDF file. It includes detailed implementation procedures, circuit connections, hardware photographs, technical explanations and project documentation.
 
-11. Conclusion
+10. Conclusion
 
 This project demonstrates the practical implementation of a 1-bit Full Adder using Verilog HDL and FPGA hardware. It provided hands-on experience in digital logic design, FPGA programming, hardware interfacing, testing, troubleshooting and collaborative project development.
 
 ---
 
-Project: Binary Addition Unit
+Project: Digital Binary Addition Unit
 Group: 7
 Development Board: Vicharak Shrike Lite
